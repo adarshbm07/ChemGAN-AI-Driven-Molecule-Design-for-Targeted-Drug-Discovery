@@ -1,0 +1,18 @@
+REMARK  Name = docking/guided_ligands\pharma_8.pdb
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  UNL     1      -2.075  -0.365   0.010  0.00  0.00    +0.000 A 
+ATOM      2  C2  UNL     1      -1.762   0.975   0.255  0.00  0.00    +0.000 A 
+ATOM      3  C3  UNL     1      -0.434   1.418   0.289  0.00  0.00    +0.000 A 
+ATOM      4  C4  UNL     1       0.553   0.455   0.066  0.00  0.00    +0.000 A 
+ATOM      5  N1  UNL     1       1.922   0.523   0.026  0.00  0.00    +0.000 N 
+ATOM      6  C5  UNL     1       2.400  -0.730  -0.233  0.00  0.00    +0.000 A 
+ATOM      7  N2  UNL     1       1.428  -1.604  -0.363  0.00  0.00    +0.000 NA
+ATOM      8  C6  UNL     1       0.271  -0.885  -0.180  0.00  0.00    +0.000 A 
+ATOM      9  C7  UNL     1      -1.065  -1.310  -0.210  0.00  0.00    +0.000 A 
+ATOM     10  H4  UNL     1       2.479   1.354   0.164  0.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0

@@ -1,0 +1,540 @@
+MODEL 1
+REMARK VINA RESULT:    -4.867      0.000      0.000
+REMARK INTER + INTRA:          -5.192
+REMARK INTER:                  -5.152
+REMARK INTRA:                  -0.041
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      23.628  25.882  14.387  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      22.506  25.086  14.117  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      21.245  25.671  13.976  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      21.106  27.052  14.095  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      19.556  27.775  13.921  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      22.219  27.855  14.349  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      23.482  27.271  14.492  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      26.061  26.006  14.570  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      24.949  25.211  14.527  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      25.044  23.995  14.633  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      26.011  26.992  14.776  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      26.928  25.531  14.794  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -4.636      3.431      4.374
+REMARK INTER + INTRA:          -4.948
+REMARK INTER:                  -4.913
+REMARK INTRA:                  -0.035
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      23.152  26.453  14.500  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      24.546  26.558  14.394  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      25.342  25.408  14.402  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      24.744  24.155  14.507  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      25.720  22.739  14.516  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      23.356  24.039  14.597  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      22.558  25.188  14.591  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      22.785  28.745  15.261  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      22.350  27.707  14.485  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      21.355  27.824  13.782  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      23.729  28.795  15.615  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      22.294  29.622  15.131  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -4.460      3.452      4.071
+REMARK INTER + INTRA:          -4.761
+REMARK INTER:                  -4.726
+REMARK INTRA:                  -0.035
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      22.863  26.868  14.600  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      22.202  25.638  14.723  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      22.916  24.441  14.615  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      24.291  24.474  14.393  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      25.172  23.003  14.261  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      24.960  25.694  14.285  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      24.248  26.892  14.391  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      22.562  29.117  15.504  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      22.057  28.114  14.725  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      20.998  28.256  14.128  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      23.535  29.158  15.767  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      22.057  29.995  15.466  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -4.404      3.472      4.055
+REMARK INTER + INTRA:          -4.703
+REMARK INTER:                  -4.669
+REMARK INTRA:                  -0.034
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      22.356  27.472  14.955  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      21.564  26.352  15.245  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      22.067  25.063  15.045  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      23.362  24.893  14.562  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      23.983  23.309  14.315  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      24.164  26.001  14.285  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      23.663  27.292  14.484  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      22.526  29.719  15.898  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      21.776  28.822  15.188  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      20.683  29.138  14.736  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      23.520  29.605  16.031  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      22.162  30.664  15.929  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -4.309      1.250      1.958
+REMARK INTER + INTRA:          -4.602
+REMARK INTER:                  -4.564
+REMARK INTRA:                  -0.038
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      23.896  25.399  14.355  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      24.156  26.776  14.393  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      23.100  27.692  14.387  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      21.785  27.233  14.351  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      20.485  28.357  14.344  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      21.516  25.863  14.328  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      22.571  24.945  14.333  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      24.896  23.253  13.752  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      25.055  24.465  14.366  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      26.125  24.774  14.874  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      24.157  23.079  13.087  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      25.737  22.695  13.664  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -4.060      3.767      4.556
+REMARK INTER + INTRA:          -4.338
+REMARK INTER:                  -4.300
+REMARK INTRA:                  -0.038
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      21.917  27.369  15.182  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      23.149  27.724  14.616  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      24.072  26.736  14.258  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      23.759  25.394  14.458  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      24.891  24.177  14.018  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      22.529  25.029  15.006  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      21.605  26.016  15.365  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      20.089  28.217  16.561  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      20.969  28.458  15.543  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      20.993  29.544  14.978  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      20.225  27.472  17.228  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      19.547  29.017  16.868  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -3.997      3.441      4.117
+REMARK INTER + INTRA:          -4.271
+REMARK INTER:                  -4.236
+REMARK INTRA:                  -0.036
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      21.276  28.037  14.978  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      22.246  27.036  15.131  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      22.169  25.861  14.377  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      21.129  25.690  13.467  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      21.032  24.246  12.539  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      20.167  26.687  13.297  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      20.242  27.863  14.050  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      22.646  29.832  15.911  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      21.404  29.270  15.802  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      20.433  29.788  16.338  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      23.394  29.616  15.268  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      22.678  30.736  16.368  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -3.976      1.910      2.294
+REMARK INTER + INTRA:          -4.250
+REMARK INTER:                  -4.218
+REMARK INTRA:                  -0.031
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      24.319  24.299  14.037  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      22.918  24.343  14.034  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      22.251  25.551  14.262  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      22.984  26.714  14.484  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      22.167  28.201  14.763  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      24.379  26.683  14.473  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      25.049  25.476  14.247  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      25.750  22.468  14.791  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      24.981  22.989  13.787  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      24.822  22.379  12.738  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      25.674  22.782  15.747  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      26.080  21.522  14.641  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -3.839      3.954      4.581
+REMARK INTER + INTRA:          -4.104
+REMARK INTER:                  -4.074
+REMARK INTRA:                  -0.030
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      20.875  27.187  15.211  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      21.273  25.844  15.272  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      22.592  25.486  14.981  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      23.516  26.470  14.637  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      25.140  26.033  14.278  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      23.134  27.812  14.589  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      21.814  28.172  14.879  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      19.074  27.435  16.842  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      19.460  27.516  15.533  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      18.673  27.880  14.669  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      19.739  27.428  17.601  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      18.146  27.788  17.046  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 10
+REMARK VINA RESULT:    -3.687      1.830      1.908
+REMARK INTER + INTRA:          -3.943
+REMARK INTER:                  -3.915
+REMARK INTRA:                  -0.029
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      22.992  25.647  14.720  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      21.816  25.521  15.472  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      21.120  26.661  15.886  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      21.594  27.924  15.543  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      20.739  29.327  16.050  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      22.756  28.060  14.781  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      23.455  26.921  14.366  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      23.381  23.881  13.078  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      23.695  24.404  14.301  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      24.549  23.881  15.006  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      22.917  24.422  12.363  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      23.965  23.113  12.768  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 11
+REMARK VINA RESULT:    -3.516      1.959      2.820
+REMARK INTER + INTRA:          -3.763
+REMARK INTER:                  -3.727
+REMARK INTRA:                  -0.036
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      21.932  27.179  14.376  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      21.819  28.451  14.954  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      20.624  29.170  14.845  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      19.542  28.615  14.167  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      18.072  29.496  14.032  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      19.640  27.342  13.601  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      20.834  26.622  13.708  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      23.169  25.110  14.769  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      23.224  26.454  14.522  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      24.299  27.025  14.393  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      22.340  24.562  14.595  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      24.058  24.624  14.735  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 12
+REMARK VINA RESULT:    -3.504      3.075      3.941
+REMARK INTER + INTRA:          -3.750
+REMARK INTER:                  -3.707
+REMARK INTRA:                  -0.043
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      20.963  28.332  14.369  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      20.006  29.285  14.743  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      18.682  29.161  14.311  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      18.313  28.082  13.512  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      16.686  27.927  12.979  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      19.256  27.120  13.146  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      20.581  27.242  13.576  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      22.600  29.539  15.722  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      22.358  28.508  14.857  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      23.255  27.743  14.527  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      21.861  29.997  16.234  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      23.525  29.554  16.134  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 13
+REMARK VINA RESULT:    -3.397      2.677      3.244
+REMARK INTER + INTRA:          -3.637
+REMARK INTER:                  -3.608
+REMARK INTRA:                  -0.029
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      21.239  26.875  14.027  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      21.316  25.545  13.591  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      20.422  25.065  12.629  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      19.456  25.917  12.097  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      18.355  25.330  10.914  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      19.381  27.247  12.513  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      20.274  27.728  13.476  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      23.429  27.787  14.609  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      22.215  27.337  15.050  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      21.938  27.349  16.243  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      23.586  28.063  13.651  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      24.019  28.212  15.314  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 14
+REMARK VINA RESULT:    -3.383      4.159      5.083
+REMARK INTER + INTRA:          -3.622
+REMARK INTER:                  -3.581
+REMARK INTRA:                  -0.041
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      20.466  28.775  16.003  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      20.114  29.835  16.849  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      18.915  29.795  17.568  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      18.073  28.692  17.448  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      16.599  28.639  18.331  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      18.422  27.624  16.620  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      19.621  27.663  15.899  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      22.704  29.720  15.747  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      21.753  28.865  15.262  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      21.974  28.178  14.273  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      22.680  30.073  16.692  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      23.610  29.664  15.298  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 15
+REMARK VINA RESULT:    -3.255     13.794     14.191
+REMARK INTER + INTRA:          -3.486
+REMARK INTER:                  -3.444
+REMARK INTRA:                  -0.043
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      23.507  24.060   0.774  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      24.825  23.869   0.339  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      25.637  22.908   0.949  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      25.128  22.132   1.988  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      26.123  20.948   2.739  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      23.811  22.304   2.418  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      22.998  23.266   1.810  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      23.306  25.891  -0.830  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      22.684  25.095   0.091  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      21.486  25.214   0.315  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      24.191  25.643  -1.248  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      22.696  26.495  -1.368  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 16
+REMARK VINA RESULT:    -3.177     13.013     13.326
+REMARK INTER + INTRA:          -3.404
+REMARK INTER:                  -3.364
+REMARK INTRA:                  -0.040
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      23.373  23.868   1.111  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      21.974  23.836   1.034  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      21.232  23.111   1.971  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      21.889  22.424   2.990  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      20.980  21.532   4.145  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      23.281  22.462   3.085  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      24.024  23.187   2.147  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      23.456  25.692  -0.511  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      24.115  24.656   0.090  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      25.284  24.414  -0.183  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      22.620  26.099  -0.119  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      24.025  26.286  -1.103  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 17
+REMARK VINA RESULT:    -3.114     13.267     13.503
+REMARK INTER + INTRA:          -3.337
+REMARK INTER:                  -3.296
+REMARK INTRA:                  -0.041
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      23.822  23.993   0.874  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      23.606  23.141   1.966  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      22.312  22.934   2.454  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      21.234  23.572   1.846  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      19.642  23.319   2.443  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      21.436  24.410   0.748  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      22.730  24.619   0.259  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      25.462  25.231  -0.446  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      25.218  24.178   0.392  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      26.125  23.440   0.752  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      24.828  26.011  -0.531  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      26.439  25.405  -0.653  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL
+MODEL 18
+REMARK VINA RESULT:    -3.037      2.197      2.720
+REMARK INTER + INTRA:          -3.255
+REMARK INTER:                  -3.224
+REMARK INTRA:                  -0.031
+REMARK UNBOUND:                -0.041
+REMARK  Name = docking/guided_ligands\pharma_2.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_2  and  C2_4
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  UNL     1      21.536  26.523  14.795  0.00  0.00    +0.000 A 
+ATOM      2  C3  UNL     1      21.021  25.902  15.941  0.00  0.00    +0.000 A 
+ATOM      3  C4  UNL     1      19.639  25.805  16.129  0.00  0.00    +0.000 A 
+ATOM      4  C5  UNL     1      18.772  26.322  15.168  0.00  0.00    +0.000 A 
+ATOM      5 CL1  UNL     1      17.073  26.204  15.396  0.00  0.00    +0.000 Cl
+ATOM      6  C6  UNL     1      19.275  26.929  14.016  0.00  0.00    +0.000 A 
+ATOM      7  C7  UNL     1      20.658  27.027  13.827  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   9
+ATOM      8  N1  UNL     1      23.580  27.842  14.572  0.00  0.00    +0.000 N 
+ATOM      9  C1  UNL     1      23.014  26.599  14.640  0.00  0.00    +0.000 C 
+ATOM     10  O1  UNL     1      23.709  25.591  14.609  0.00  0.00    +0.000 OA
+ATOM     11  H1  UNL     1      23.097  28.672  14.879  0.00  0.00    +0.000 HD
+ATOM     12  H2  UNL     1      24.593  27.862  14.596  0.00  0.00    +0.000 HD
+ENDBRANCH   1   9
+TORSDOF 1
+ENDMDL

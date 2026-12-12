@@ -1,0 +1,11 @@
+Ligand,MW,LogP,Aromatic_Rings,HBD,HBA,Rotatable_Bonds
+ligand_73.pdb,310.36,1.92,3,1,5,1
+ligand_41.pdb,324.43,2.24,3,2,4,2
+ligand_46.pdb,274.37,1.99,2,2,4,0
+ligand_211.pdb,321.3,3.63,3,1,2,0
+ligand_47.pdb,322.45,2.58,2,2,5,2
+ligand_199.pdb,303.41,2.53,2,1,5,3
+ligand_54.pdb,306.41,0.43,3,3,4,0
+ligand_171.pdb,373.41,3.32,3,1,6,1
+ligand_210.pdb,281.4,4.11,3,1,1,1
+ligand_170.pdb,330.43,3.07,2,2,4,4

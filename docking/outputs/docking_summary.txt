@@ -1,0 +1,10 @@
+CHEMGAN DOCKING ANALYSIS REPORT
+===================================
+
+Total Docked Ligands : 216
+Average Affinity     : -5.245 kcal/mol
+Best Affinity        : -7.268 kcal/mol
+Worst Affinity       : -4.056 kcal/mol
+Std Deviation        : 0.488
+
+Docking Quality      : Strong docking candidates

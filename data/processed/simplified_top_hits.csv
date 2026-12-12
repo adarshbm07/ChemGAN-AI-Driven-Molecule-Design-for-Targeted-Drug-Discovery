@@ -1,0 +1,15 @@
+Parent,Type,Binding_Affinity,SMILES
+ligand_73.pdb,Original,-7.268,CCC1=NOC2=c3ccccc3=CCCC(=O)NC(=CC2)N=N1
+ligand_73.pdb,Variant_1,-7.268,CCC1=NOC2=c3ccccc3=CCCC(=O)NC(=CC2)O1
+ligand_41.pdb,Original,-6.733,CC1=CC=CN(CC2C=C3C=CC=C3CC(=O)NCNCC2)N=C1
+ligand_46.pdb,Original,-6.399,CC1=CNCC2CC(=C1)N=C(C)N=C(C)NC(=O)C2C
+ligand_211.pdb,Original,-6.296,O=C1CCC2CC=CC2=CC2=C(C(=O)N2)C(F)=C(F)C=C(F)C1
+ligand_47.pdb,Original,-6.284,CC1=NC(C)=NC=CC2CCCC(CO)CC2COC(CO)C1
+ligand_199.pdb,Original,-6.254,Cc1nnn(CNC(=O)C2=CC=CCC(C)CCCCC2)n1
+ligand_54.pdb,Original,-6.169,CC1CC2N=CC2C(C)CCCC2NCC(=O)NC2NC1=O
+ligand_171.pdb,Original,-6.076,COc1ccc2cnnc(cc1)C1C=C1C=C(F)NC(F)N(C)CCC=N2
+ligand_171.pdb,Variant_2,-6.076,CN1CCC=Nc2ccc(O)ccc(nnc2)C2C=C2C=C(F)NC1F
+ligand_210.pdb,Original,-6.026,O=C1C=CC=CCCCCC2(CC(c3ccccc3)C2)N1
+ligand_170.pdb,Original,-6.023,COc1ccc(CNNC(=O)N2C=CN=C(C)CC(C)CC2)cc1
+ligand_170.pdb,Variant_1,-6.023,CC1=NC=CN(C(=O)NNCc2ccc(O)cc2)CCC(C)C1
+ligand_170.pdb,Variant_2,-6.023,COc1ccc(CNC(=O)N2C=CN=C(C)CC(C)CC2)cc1

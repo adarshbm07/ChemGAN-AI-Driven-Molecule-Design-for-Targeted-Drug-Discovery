@@ -1,0 +1,12 @@
+Parent,Binding_Affinity,Analog_ID,SMILES
+ligand_73.pdb,-7.268,ligand_73.pdb_A1,O=C1CCC=c2ccccc2=C2CC=C(N=NC=NO2)N1
+ligand_41.pdb,-6.733,ligand_41.pdb_A1,O=C1CC2=CC=CC2=CC(CN2C=CC=CC=N2)CCNCN1
+ligand_46.pdb,-6.399,ligand_46.pdb_A1,O=C1CC2CNC=CC=C(C2)N=CN=CN1
+ligand_211.pdb,-6.296,ligand_211.pdb_A1,O=C1CC=CC=CC2=C(C=C3C=CCC3CC1)NC2=O
+ligand_47.pdb,-6.284,ligand_47.pdb_A1,C1=CC2CCCCCC2COCCC=NC=N1
+ligand_199.pdb,-6.254,ligand_199.pdb_A1,O=C(NCn1ncnn1)C1=CC=CCCCCCCC1
+ligand_54.pdb,-6.169,ligand_54.pdb_A1,O=C1CCC2N=CC2CCCCC2NCC(=O)NC2N1
+ligand_171.pdb,-6.076,ligand_171.pdb_A1,C1=CC2=CC2c2cccccc(cnn2)N=CCCNCN1
+ligand_210.pdb,-6.026,ligand_210.pdb_A1,O=C1C=CC=CCCCCC2(CC(c3ccccc3)C2)N1
+ligand_170.pdb,-6.023,ligand_170.pdb_A1,O=C(NCc1ccccc1)N1C=CN=CCCCC1
+ligand_170.pdb,-6.023,ligand_170.pdb_A2,O=C(NNCc1ccccc1)N1C=CN=CCCCC1
